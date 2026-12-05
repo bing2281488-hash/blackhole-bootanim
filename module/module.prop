@@ -1,0 +1,6 @@
+id=blackhole_bootanim
+name=BlackHole Boot Animation
+version=v1.0
+versionCode=1
+author=me
+description=Boot animation Black Hole for Poco F6 (HyperOS). Replaces /product/media/bootanimation.zip systemlessly.
